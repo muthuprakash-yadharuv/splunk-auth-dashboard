@@ -1,0 +1,54 @@
+2026-12-01 10:44:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-01 11:06:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-01 11:34:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-02 09:02:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-02 09:15:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-02 09:43:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-03 10:14:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-03 11:03:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-03 11:56:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-04 09:32:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-04 10:36:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-04 11:43:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-05 22:00:00 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:05 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:10 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:15 EventCode=4625 Account_Name=svc_backup Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:20 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:25 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:30 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:35 EventCode=4625 Account_Name=bob Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:40 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:45 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:50 EventCode=4625 Account_Name=bob Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:00:55 EventCode=4625 Account_Name=bob Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:00 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:05 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:10 EventCode=4625 Account_Name=svc_backup Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:15 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:20 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:25 EventCode=4625 Account_Name=svc_backup Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:30 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:35 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:40 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:45 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:50 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:01:55 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:00 EventCode=4625 Account_Name=svc_backup Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:05 EventCode=4625 Account_Name=alice Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:10 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:15 EventCode=4625 Account_Name=guest Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:20 EventCode=4625 Account_Name=bob Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-05 22:02:25 EventCode=4625 Account_Name=Administrator Logon_Type=10 Source_Network_Address=203.0.113.99 Workstation=WIN-RDP01 Failure_Reason="Unknown user name or bad password"
+2026-12-07 09:48:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-07 11:00:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-07 11:09:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-08 09:00:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-08 10:26:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-08 11:03:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-09 09:13:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE
+2026-12-09 09:40:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-09 10:33:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-10 10:04:00 EventCode=4624 Account_Name=carol Logon_Type=2 Source_Network_Address=198.51.100.12 Workstation=WIN-CAROL
+2026-12-10 11:19:00 EventCode=4624 Account_Name=bob Logon_Type=2 Source_Network_Address=198.51.100.11 Workstation=WIN-BOB
+2026-12-10 11:44:00 EventCode=4624 Account_Name=alice Logon_Type=2 Source_Network_Address=198.51.100.10 Workstation=WIN-ALICE

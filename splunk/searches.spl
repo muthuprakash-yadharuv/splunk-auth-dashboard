@@ -1,0 +1,72 @@
+# Splunk searches for the authentication lab
+# Index: auth_lab | SSH sourcetype: linux_secure | Windows sourcetype: winsec_sim
+# Set the time range to "All time" (sample data is dated 2026-12-01 to 2026-12-10).
+
+# ---------------------------------------------------------------
+# 1. Failed SSH logins over time
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure "Failed password"
+| timechart span=1h count AS failed_logins
+
+# ---------------------------------------------------------------
+# 2. SSH brute force: 10 or more failures from one IP within 5 minutes
+#    MITRE ATT&CK: T1110.001 Password Guessing
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure "Failed password"
+| rex "Failed password for (?:invalid user )?(?<user>\S+) from (?<src_ip>\d{1,3}(?:\.\d{1,3}){3})"
+| sort 0 _time
+| streamstats time_window=5m count AS fails_5m by src_ip
+| stats max(fails_5m) AS max_fails_in_5m dc(user) AS users_tried earliest(_time) AS first_seen latest(_time) AS last_seen by src_ip
+| where max_fails_in_5m>=10
+| convert ctime(first_seen) ctime(last_seen)
+
+# ---------------------------------------------------------------
+# 3. Possible compromise: many failures followed by a successful login from the same IP
+#    Highest priority alert: the attacker may have guessed a password.
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure ("Failed password" OR "Accepted password")
+| rex "(?<outcome>Failed|Accepted) password for (?:invalid user )?(?<user>\S+) from (?<src_ip>\d{1,3}(?:\.\d{1,3}){3})"
+| stats count(eval(outcome="Failed")) AS failed count(eval(outcome="Accepted")) AS accepted values(eval(if(outcome="Accepted",user,null()))) AS accounts_logged_in by src_ip
+| where failed>=10 AND accepted>=1
+
+# ---------------------------------------------------------------
+# 4. Password spray: one IP tries many different usernames, few attempts each
+#    MITRE ATT&CK: T1110.003 Password Spraying
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure "Failed password"
+| rex "Failed password for (?:invalid user )?(?<user>\S+) from (?<src_ip>\d{1,3}(?:\.\d{1,3}){3})"
+| stats dc(user) AS distinct_users count AS attempts by src_ip
+| eval attempts_per_user=round(attempts/distinct_users,1)
+| where distinct_users>=8 AND attempts_per_user<=3
+
+# ---------------------------------------------------------------
+# 5. Impossible travel: successful logins by one user too far apart for the time elapsed
+#    Uses the ip_geo.csv lookup (synthetic). With real data replace the lookup with: | iplocation src_ip
+#    MITRE ATT&CK: T1078 Valid Accounts
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure "Accepted password"
+| rex "Accepted password for (?<user>\S+) from (?<src_ip>\d{1,3}(?:\.\d{1,3}){3})"
+| lookup ip_geo.csv ip AS src_ip OUTPUT city country lat lon
+| eval lat=tonumber(lat), lon=tonumber(lon)
+| sort 0 user _time
+| streamstats current=f last(_time) AS prev_time last(lat) AS prev_lat last(lon) AS prev_lon last(city) AS prev_city by user
+| eval hours=(_time-prev_time)/3600
+| eval dist_km=round(6371*2*asin(sqrt(pow(sin(((lat-prev_lat)*pi()/180)/2),2)+cos(prev_lat*pi()/180)*cos(lat*pi()/180)*pow(sin(((lon-prev_lon)*pi()/180)/2),2))),0)
+| eval speed_kmh=round(dist_km/hours,0)
+| where hours>0 AND dist_km>500 AND speed_kmh>900
+| table _time user prev_city city dist_km hours speed_kmh
+| eval hours=round(hours,2)
+
+# ---------------------------------------------------------------
+# 6. Windows failed logons (EventCode 4625) per source IP: RDP password spray
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=winsec_sim EventCode=4625
+| stats count AS failures dc(Account_Name) AS accounts_targeted values(Account_Name) AS accounts by Source_Network_Address
+| where failures>=10
+
+# ---------------------------------------------------------------
+# 7. Most targeted usernames (SSH)
+# ---------------------------------------------------------------
+index=auth_lab sourcetype=linux_secure "Failed password"
+| rex "Failed password for (?:invalid user )?(?<user>\S+) from"
+| top limit=10 user

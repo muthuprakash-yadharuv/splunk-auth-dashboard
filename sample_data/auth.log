@@ -1,0 +1,147 @@
+2026-12-01T10:23:02+05:30 web01 sshd[29900]: Failed password for alice from 198.51.100.10 port 50785 ssh2
+2026-12-01T10:23:10+05:30 web01 sshd[17356]: Accepted password for alice from 198.51.100.10 port 44754 ssh2
+2026-12-01T11:03:55+05:30 web01 sshd[17821]: Accepted password for alice from 198.51.100.10 port 48693 ssh2
+2026-12-01T15:06:37+05:30 web01 sshd[26413]: Failed password for bob from 198.51.100.11 port 55927 ssh2
+2026-12-01T15:06:45+05:30 web01 sshd[5504]: Accepted password for bob from 198.51.100.11 port 49513 ssh2
+2026-12-01T15:20:40+05:30 web01 sshd[12264]: Failed password for erin from 198.51.100.14 port 41787 ssh2
+2026-12-01T15:20:48+05:30 web01 sshd[29004]: Accepted password for erin from 198.51.100.14 port 62711 ssh2
+2026-12-01T15:31:33+05:30 web01 sshd[13238]: Failed password for carol from 198.51.100.12 port 57390 ssh2
+2026-12-01T15:31:41+05:30 web01 sshd[19952]: Accepted password for carol from 198.51.100.12 port 56930 ssh2
+2026-12-01T15:35:36+05:30 web01 sshd[5430]: Accepted password for bob from 198.51.100.11 port 58827 ssh2
+2026-12-01T15:51:00+05:30 web01 sshd[9151]: Failed password for alice from 198.51.100.10 port 54500 ssh2
+2026-12-01T15:51:08+05:30 web01 sshd[24081]: Accepted password for alice from 198.51.100.10 port 59758 ssh2
+2026-12-01T16:26:15+05:30 web01 sshd[18935]: Accepted password for carol from 198.51.100.12 port 53134 ssh2
+2026-12-01T17:37:59+05:30 web01 sshd[17720]: Accepted password for erin from 198.51.100.14 port 52605 ssh2
+2026-12-01T17:54:04+05:30 web01 sshd[13091]: Accepted password for bob from 198.51.100.11 port 60689 ssh2
+2026-12-01T17:59:02+05:30 web01 sshd[22001]: Accepted password for erin from 198.51.100.14 port 63455 ssh2
+2026-12-01T17:59:26+05:30 web01 sshd[12492]: Failed password for dave from 198.51.100.13 port 49449 ssh2
+2026-12-01T17:59:34+05:30 web01 sshd[8827]: Accepted password for dave from 198.51.100.13 port 58391 ssh2
+2026-12-02T09:43:54+05:30 web01 sshd[2971]: Accepted password for erin from 198.51.100.14 port 48096 ssh2
+2026-12-02T13:40:20+05:30 web01 sshd[15800]: Accepted password for bob from 198.51.100.11 port 58004 ssh2
+2026-12-02T14:33:46+05:30 web01 sshd[5970]: Accepted password for bob from 198.51.100.11 port 64635 ssh2
+2026-12-02T14:54:24+05:30 web01 sshd[5965]: Accepted password for alice from 198.51.100.10 port 40005 ssh2
+2026-12-02T15:28:49+05:30 web01 sshd[19262]: Accepted password for dave from 198.51.100.13 port 58612 ssh2
+2026-12-02T15:59:24+05:30 web01 sshd[8879]: Accepted password for carol from 198.51.100.12 port 49235 ssh2
+2026-12-02T16:22:27+05:30 web01 sshd[15910]: Accepted password for alice from 198.51.100.10 port 61777 ssh2
+2026-12-02T17:20:53+05:30 web01 sshd[22205]: Accepted password for dave from 198.51.100.13 port 49900 ssh2
+2026-12-03T09:17:03+05:30 web01 sshd[26782]: Accepted password for alice from 198.51.100.10 port 49089 ssh2
+2026-12-03T11:38:36+05:30 web01 sshd[5620]: Accepted password for alice from 198.51.100.10 port 54519 ssh2
+2026-12-03T12:27:27+05:30 web01 sshd[7193]: Accepted password for bob from 198.51.100.11 port 63852 ssh2
+2026-12-03T14:03:51+05:30 web01 sshd[12204]: Failed password for erin from 198.51.100.14 port 56070 ssh2
+2026-12-03T14:03:59+05:30 web01 sshd[19372]: Accepted password for erin from 198.51.100.14 port 53189 ssh2
+2026-12-03T14:11:25+05:30 web01 sshd[1085]: Failed password for dave from 198.51.100.13 port 50032 ssh2
+2026-12-03T14:11:33+05:30 web01 sshd[16379]: Accepted password for dave from 198.51.100.13 port 63949 ssh2
+2026-12-03T14:18:12+05:30 web01 sshd[20467]: Failed password for dave from 198.51.100.13 port 45380 ssh2
+2026-12-03T14:18:20+05:30 web01 sshd[24180]: Accepted password for dave from 198.51.100.13 port 44635 ssh2
+2026-12-03T14:21:14+05:30 web01 sshd[9184]: Accepted password for dave from 198.51.100.13 port 50368 ssh2
+2026-12-03T14:41:11+05:30 web01 sshd[14473]: Accepted password for erin from 198.51.100.14 port 58239 ssh2
+2026-12-03T14:47:24+05:30 web01 sshd[29203]: Accepted password for bob from 198.51.100.11 port 43621 ssh2
+2026-12-03T15:17:37+05:30 web01 sshd[11558]: Accepted password for carol from 198.51.100.12 port 63101 ssh2
+2026-12-03T15:26:34+05:30 web01 sshd[27504]: Accepted password for carol from 198.51.100.12 port 50332 ssh2
+2026-12-04T02:10:00+05:30 web01 sshd[1785]: Failed password for invalid user admin from 203.0.113.7 port 40127 ssh2
+2026-12-04T02:10:03+05:30 web01 sshd[22298]: Failed password for invalid user postgres from 203.0.113.7 port 52270 ssh2
+2026-12-04T02:10:04+05:30 web01 sshd[4617]: Failed password for invalid user oracle from 203.0.113.7 port 62769 ssh2
+2026-12-04T02:10:06+05:30 web01 sshd[27577]: Failed password for invalid user postgres from 203.0.113.7 port 49844 ssh2
+2026-12-04T02:10:09+05:30 web01 sshd[5249]: Failed password for ubuntu from 203.0.113.7 port 60642 ssh2
+2026-12-04T02:10:10+05:30 web01 sshd[24649]: Failed password for invalid user oracle from 203.0.113.7 port 50345 ssh2
+2026-12-04T02:10:12+05:30 web01 sshd[6697]: Failed password for invalid user postgres from 203.0.113.7 port 51281 ssh2
+2026-12-04T02:10:14+05:30 web01 sshd[24771]: Failed password for invalid user admin from 203.0.113.7 port 42996 ssh2
+2026-12-04T02:10:17+05:30 web01 sshd[10030]: Failed password for root from 203.0.113.7 port 46430 ssh2
+2026-12-04T02:10:19+05:30 web01 sshd[26245]: Failed password for invalid user admin from 203.0.113.7 port 42914 ssh2
+2026-12-04T02:10:20+05:30 web01 sshd[13717]: Failed password for invalid user test from 203.0.113.7 port 64599 ssh2
+2026-12-04T02:10:23+05:30 web01 sshd[11054]: Failed password for ubuntu from 203.0.113.7 port 53479 ssh2
+2026-12-04T02:10:24+05:30 web01 sshd[3385]: Failed password for invalid user oracle from 203.0.113.7 port 55929 ssh2
+2026-12-04T02:10:27+05:30 web01 sshd[3254]: Failed password for invalid user postgres from 203.0.113.7 port 54490 ssh2
+2026-12-04T02:10:29+05:30 web01 sshd[19680]: Failed password for ubuntu from 203.0.113.7 port 57222 ssh2
+2026-12-04T02:10:30+05:30 web01 sshd[3227]: Failed password for invalid user oracle from 203.0.113.7 port 55733 ssh2
+2026-12-04T02:10:32+05:30 web01 sshd[26261]: Failed password for invalid user postgres from 203.0.113.7 port 51868 ssh2
+2026-12-04T02:10:34+05:30 web01 sshd[14874]: Failed password for ubuntu from 203.0.113.7 port 62866 ssh2
+2026-12-04T02:10:37+05:30 web01 sshd[20883]: Failed password for invalid user postgres from 203.0.113.7 port 56668 ssh2
+2026-12-04T02:10:38+05:30 web01 sshd[18275]: Failed password for invalid user admin from 203.0.113.7 port 47162 ssh2
+2026-12-04T02:10:41+05:30 web01 sshd[24521]: Failed password for invalid user oracle from 203.0.113.7 port 61753 ssh2
+2026-12-04T02:10:43+05:30 web01 sshd[7259]: Failed password for ubuntu from 203.0.113.7 port 64394 ssh2
+2026-12-04T02:10:44+05:30 web01 sshd[4503]: Failed password for invalid user admin from 203.0.113.7 port 59633 ssh2
+2026-12-04T02:10:47+05:30 web01 sshd[28421]: Failed password for invalid user test from 203.0.113.7 port 41562 ssh2
+2026-12-04T02:10:48+05:30 web01 sshd[16514]: Failed password for root from 203.0.113.7 port 52727 ssh2
+2026-12-04T02:10:51+05:30 web01 sshd[1948]: Failed password for invalid user postgres from 203.0.113.7 port 50114 ssh2
+2026-12-04T02:10:52+05:30 web01 sshd[1363]: Failed password for invalid user admin from 203.0.113.7 port 59584 ssh2
+2026-12-04T02:10:54+05:30 web01 sshd[28432]: Failed password for ubuntu from 203.0.113.7 port 58963 ssh2
+2026-12-04T02:10:56+05:30 web01 sshd[19684]: Failed password for invalid user test from 203.0.113.7 port 61766 ssh2
+2026-12-04T02:10:58+05:30 web01 sshd[1391]: Failed password for invalid user admin from 203.0.113.7 port 56612 ssh2
+2026-12-04T02:11:00+05:30 web01 sshd[4095]: Failed password for ubuntu from 203.0.113.7 port 55152 ssh2
+2026-12-04T02:11:03+05:30 web01 sshd[10291]: Failed password for invalid user postgres from 203.0.113.7 port 41987 ssh2
+2026-12-04T02:11:04+05:30 web01 sshd[9270]: Failed password for invalid user test from 203.0.113.7 port 55770 ssh2
+2026-12-04T02:11:07+05:30 web01 sshd[10674]: Failed password for root from 203.0.113.7 port 62180 ssh2
+2026-12-04T02:11:09+05:30 web01 sshd[26553]: Failed password for invalid user admin from 203.0.113.7 port 41148 ssh2
+2026-12-04T02:11:10+05:30 web01 sshd[26606]: Failed password for invalid user test from 203.0.113.7 port 61641 ssh2
+2026-12-04T02:11:13+05:30 web01 sshd[4698]: Failed password for invalid user admin from 203.0.113.7 port 53429 ssh2
+2026-12-04T02:11:14+05:30 web01 sshd[9248]: Failed password for invalid user test from 203.0.113.7 port 56685 ssh2
+2026-12-04T02:11:17+05:30 web01 sshd[19097]: Failed password for invalid user postgres from 203.0.113.7 port 51006 ssh2
+2026-12-04T02:11:19+05:30 web01 sshd[27499]: Failed password for ubuntu from 203.0.113.7 port 46914 ssh2
+2026-12-04T02:11:21+05:30 web01 sshd[20820]: Failed password for root from 203.0.113.7 port 42308 ssh2
+2026-12-04T02:11:23+05:30 web01 sshd[6544]: Failed password for ubuntu from 203.0.113.7 port 44896 ssh2
+2026-12-04T02:11:24+05:30 web01 sshd[15739]: Failed password for root from 203.0.113.7 port 51637 ssh2
+2026-12-04T02:11:26+05:30 web01 sshd[27585]: Failed password for invalid user oracle from 203.0.113.7 port 40256 ssh2
+2026-12-04T02:11:28+05:30 web01 sshd[10116]: Failed password for root from 203.0.113.7 port 53415 ssh2
+2026-12-04T02:11:36+05:30 web01 sshd[12842]: Failed password for deploy from 203.0.113.7 port 58788 ssh2
+2026-12-04T02:11:41+05:30 web01 sshd[19401]: Accepted password for deploy from 203.0.113.7 port 54105 ssh2
+2026-12-04T09:56:54+05:30 web01 sshd[9858]: Accepted password for alice from 198.51.100.10 port 53674 ssh2
+2026-12-04T10:22:21+05:30 web01 sshd[28377]: Accepted password for carol from 198.51.100.12 port 60799 ssh2
+2026-12-04T10:26:31+05:30 web01 sshd[21176]: Accepted password for erin from 198.51.100.14 port 41743 ssh2
+2026-12-04T10:59:25+05:30 web01 sshd[29950]: Accepted password for carol from 198.51.100.12 port 48882 ssh2
+2026-12-04T11:39:48+05:30 web01 sshd[7058]: Accepted password for bob from 198.51.100.11 port 52483 ssh2
+2026-12-04T12:51:00+05:30 web01 sshd[26320]: Accepted password for alice from 198.51.100.10 port 58553 ssh2
+2026-12-04T13:06:41+05:30 web01 sshd[8055]: Accepted password for dave from 198.51.100.13 port 59214 ssh2
+2026-12-04T16:11:02+05:30 web01 sshd[3068]: Accepted password for carol from 198.51.100.12 port 60806 ssh2
+2026-12-04T16:50:03+05:30 web01 sshd[27868]: Accepted password for alice from 198.51.100.10 port 48349 ssh2
+2026-12-04T16:50:57+05:30 web01 sshd[19453]: Accepted password for erin from 198.51.100.14 port 43562 ssh2
+2026-12-06T14:05:00+05:30 web01 sshd[5604]: Failed password for alice from 203.0.113.99 port 41719 ssh2
+2026-12-06T14:08:00+05:30 web01 sshd[13600]: Failed password for bob from 203.0.113.99 port 50561 ssh2
+2026-12-06T14:11:00+05:30 web01 sshd[16570]: Failed password for carol from 203.0.113.99 port 63509 ssh2
+2026-12-06T14:14:00+05:30 web01 sshd[2412]: Failed password for dave from 203.0.113.99 port 62600 ssh2
+2026-12-06T14:17:00+05:30 web01 sshd[7848]: Failed password for erin from 203.0.113.99 port 46795 ssh2
+2026-12-06T14:20:00+05:30 web01 sshd[4711]: Failed password for invalid user admin from 203.0.113.99 port 41951 ssh2
+2026-12-06T14:23:00+05:30 web01 sshd[2705]: Failed password for invalid user guest from 203.0.113.99 port 58048 ssh2
+2026-12-06T14:26:00+05:30 web01 sshd[17637]: Failed password for invalid user support from 203.0.113.99 port 44347 ssh2
+2026-12-06T14:29:00+05:30 web01 sshd[23969]: Failed password for invalid user info from 203.0.113.99 port 53065 ssh2
+2026-12-06T14:32:00+05:30 web01 sshd[14034]: Failed password for invalid user backup from 203.0.113.99 port 59004 ssh2
+2026-12-06T14:35:00+05:30 web01 sshd[3997]: Failed password for invalid user finance from 203.0.113.99 port 45169 ssh2
+2026-12-06T14:38:00+05:30 web01 sshd[10063]: Failed password for invalid user hr from 203.0.113.99 port 41807 ssh2
+2026-12-06T14:41:00+05:30 web01 sshd[16335]: Failed password for invalid user sales from 203.0.113.99 port 56253 ssh2
+2026-12-07T09:19:54+05:30 web01 sshd[27920]: Failed password for erin from 198.51.100.14 port 45274 ssh2
+2026-12-07T09:20:02+05:30 web01 sshd[1892]: Accepted password for erin from 198.51.100.14 port 55773 ssh2
+2026-12-07T10:28:46+05:30 web01 sshd[5042]: Failed password for bob from 198.51.100.11 port 56067 ssh2
+2026-12-07T10:28:54+05:30 web01 sshd[2143]: Accepted password for bob from 198.51.100.11 port 40331 ssh2
+2026-12-07T10:41:10+05:30 web01 sshd[14525]: Accepted password for dave from 198.51.100.13 port 48141 ssh2
+2026-12-07T11:05:55+05:30 web01 sshd[17328]: Accepted password for carol from 198.51.100.12 port 53921 ssh2
+2026-12-07T13:28:43+05:30 web01 sshd[29452]: Accepted password for alice from 198.51.100.10 port 46593 ssh2
+2026-12-07T15:38:11+05:30 web01 sshd[20548]: Accepted password for alice from 198.51.100.10 port 49200 ssh2
+2026-12-07T17:17:42+05:30 web01 sshd[6735]: Accepted password for bob from 198.51.100.11 port 58480 ssh2
+2026-12-08T09:00:00+05:30 web01 sshd[22787]: Accepted password for alice from 198.51.100.10 port 42334 ssh2
+2026-12-08T09:40:00+05:30 web01 sshd[11975]: Accepted password for alice from 192.0.2.50 port 53721 ssh2
+2026-12-08T09:41:42+05:30 web01 sshd[26838]: Accepted password for carol from 198.51.100.12 port 62621 ssh2
+2026-12-08T10:07:41+05:30 web01 sshd[26709]: Accepted password for alice from 198.51.100.10 port 50876 ssh2
+2026-12-08T10:21:06+05:30 web01 sshd[4236]: Accepted password for bob from 198.51.100.11 port 43036 ssh2
+2026-12-08T11:02:33+05:30 web01 sshd[11512]: Accepted password for bob from 198.51.100.11 port 42943 ssh2
+2026-12-08T11:12:34+05:30 web01 sshd[26940]: Accepted password for dave from 198.51.100.13 port 55589 ssh2
+2026-12-08T12:16:08+05:30 web01 sshd[23583]: Accepted password for erin from 198.51.100.14 port 45127 ssh2
+2026-12-08T13:08:59+05:30 web01 sshd[19921]: Accepted password for erin from 198.51.100.14 port 59628 ssh2
+2026-12-08T16:33:51+05:30 web01 sshd[29838]: Accepted password for alice from 198.51.100.10 port 61002 ssh2
+2026-12-08T16:47:35+05:30 web01 sshd[13358]: Failed password for alice from 198.51.100.10 port 62209 ssh2
+2026-12-08T16:47:43+05:30 web01 sshd[1752]: Accepted password for alice from 198.51.100.10 port 54596 ssh2
+2026-12-08T17:11:53+05:30 web01 sshd[13323]: Accepted password for bob from 198.51.100.11 port 58028 ssh2
+2026-12-09T09:18:47+05:30 web01 sshd[2542]: Accepted password for alice from 198.51.100.10 port 55229 ssh2
+2026-12-09T09:35:44+05:30 web01 sshd[16360]: Accepted password for carol from 198.51.100.12 port 60523 ssh2
+2026-12-09T10:00:35+05:30 web01 sshd[21352]: Accepted password for alice from 198.51.100.10 port 53785 ssh2
+2026-12-09T10:20:11+05:30 web01 sshd[29123]: Accepted password for dave from 198.51.100.13 port 50267 ssh2
+2026-12-09T12:17:25+05:30 web01 sshd[21952]: Failed password for carol from 198.51.100.12 port 58906 ssh2
+2026-12-09T12:17:33+05:30 web01 sshd[25796]: Accepted password for carol from 198.51.100.12 port 56140 ssh2
+2026-12-09T14:59:49+05:30 web01 sshd[18278]: Accepted password for bob from 198.51.100.11 port 44779 ssh2
+2026-12-09T15:31:20+05:30 web01 sshd[2793]: Accepted password for erin from 198.51.100.14 port 49159 ssh2
+2026-12-09T16:09:34+05:30 web01 sshd[24193]: Accepted password for erin from 198.51.100.14 port 54629 ssh2
+2026-12-09T17:07:51+05:30 web01 sshd[15983]: Accepted password for bob from 198.51.100.11 port 47773 ssh2
+2026-12-10T11:17:48+05:30 web01 sshd[26565]: Accepted password for bob from 198.51.100.11 port 44049 ssh2
+2026-12-10T12:06:49+05:30 web01 sshd[13857]: Accepted password for carol from 198.51.100.12 port 51414 ssh2
+2026-12-10T14:53:45+05:30 web01 sshd[11835]: Accepted password for dave from 198.51.100.13 port 56193 ssh2
+2026-12-10T16:23:25+05:30 web01 sshd[20499]: Accepted password for erin from 198.51.100.14 port 55966 ssh2
+2026-12-10T16:39:15+05:30 web01 sshd[25588]: Accepted password for alice from 198.51.100.10 port 49377 ssh2
